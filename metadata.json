@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "From vague requests to validated project briefs. Evidence-grounded requirement analysis, ambiguity detection, and scope protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
